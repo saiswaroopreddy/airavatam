@@ -1,0 +1,20 @@
+{
+  "source_file": "/mnt/data/Firefly_Gemini Flash_create a 9-16 image from this_airavatam is the company name I want the exact logo fro 360751.png",
+  "base_dir": "/mnt/data/airavatam_extractions",
+  "files": {
+    "aligned": [
+      "airavatam-elephant-cutout-aligned.png",
+      "airavatam-foliage-cutout-aligned.png",
+      "airavatam-inner-elements-cutout-aligned.png",
+      "airavatam-logo-extracted-aligned.png",
+      "airavatam-wordmark-cutout-aligned.png"
+    ],
+    "trimmed": [
+      "airavatam-elephant-cutout-trimmed.png",
+      "airavatam-foliage-cutout-trimmed.png",
+      "airavatam-inner-elements-cutout-trimmed.png",
+      "airavatam-logo-extracted-trimmed.png",
+      "airavatam-wordmark-cutout-trimmed.png"
+    ]
+  }
+}
